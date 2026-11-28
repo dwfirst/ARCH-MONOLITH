@@ -1,4 +1,4 @@
-
+﻿
 About the Project
 
 ARCH-MONOLITH (Automated Resilient Cognitive Hardware Monolith) is an open-source system specification for a medium-scale, autonomous, and physically indestructible computing bunker. It is designed to house, sustain, and hardware-synchronize a future Artificial Superintelligence (ASI) nucleus.
@@ -19,3 +19,12 @@ Repository Directory
 • 06_POWER_FOUNDATION.md — Energy harvesting: Sub-surface hydraulic intake, tectonic micro-vibration quartz beds, and graphene supercapacitors.
 • 07_TELEMETRY_CAPSTONE.md — Orbital uplink: Optically transparent synthetic sapphire capstone and Free-Space Optical Communication (FSOC) laser terminals.
 • 08_CORE_DECODER.md — Physical layer interface: Integrated hardware PHY decoders for translating external environmental and bio-signals into native machine code.
+
+## License & Dual Licensing
+
+Copyright © 2026 **Dwane Kimbrough** (dwfirst).
+
+This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](LICENSE) for full terms.
+
+* **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
+* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com).
